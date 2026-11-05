@@ -1,32 +1,33 @@
 {
-  "schemaVersion": 1,
-  "appName": "Bitcoin Cash Topup",
-  "androidAppLabel": "BCH Topups",
-  "platform": "android",
-  "packageName": "app.bitcoincashtopup.android",
-  "releaseChannel": "alpha",
-  "latest": {
-    "versionCode": 8,
-    "versionName": "0.1.3-alpha",
-    "releaseTag": "v0.1.3-alpha",
-    "releaseTitle": "Bitcoin Cash Topup v0.1.3-alpha",
-    "releaseDate": "2026-08-05",
-    "releasePageUrl": "https://github.com/NeonDaThal/bitcoin-cash-topup-releases/releases/tag/v0.1.3-alpha",
-    "apkDownloadUrl": "https://github.com/NeonDaThal/bitcoin-cash-topup-releases/releases/download/v0.1.3-alpha/BitcoinCashTopup-v0.1.3-alpha.apk",
-    "apkFileName": "BitcoinCashTopup-v0.1.3-alpha.apk",
-    "apkSha256": "ab669f50e79fd02779645df6ca9c2b2f9c442a52e27acafacc7261ac476ab536",
-    "signingCertificateSha256": "C2:25:E9:49:AA:31:7A:DE:F1:D3:F8:F8:DF:09:35:25:09:0F:AA:B1:F8:3A:9E:F2:37:05:20:32:8C:B0:B3:45",
-    "isPrerelease": true,
-    "releaseNotes": [
-      "Polished the Update Available drawer item so it feels more positive and prominent.",
-      "Replaced the previous warning-style update icon with a clearer update/download-style icon.",
-      "Improved the Download Update button spacing and branded styling.",
-      "Prevented the PIN privacy cover from briefly flashing when opening the official GitHub release page from the update dialog.",
-      "Refined English update-flow wording."
-    ]
-  },
-  "minimumSupportedVersionCode": 1,
-  "mandatoryUpdate": false,
-  "updateMessage": "A new alpha version of BCH Topups is available.",
-  "installWarning": "Only install APKs from the official Bitcoin Cash Topup GitHub release page. Android may show a safety warning because BCH Topups is installed outside Google Play."
+    "schemaVersion":  1,
+    "appName":  "Bitcoin Cash Topup",
+    "androidAppLabel":  "BCH Topups",
+    "platform":  "android",
+    "packageName":  "app.bitcoincashtopup.android",
+    "releaseChannel":  "alpha",
+    "latest":  {
+                   "versionCode":  9,
+                   "versionName":  "0.1.4-alpha",
+                   "releaseTag":  "v0.1.4-alpha",
+                   "releaseTitle":  "Bitcoin Cash Topup v0.1.4-alpha",
+                   "releaseDate":  "2026-11-05",
+                   "releasePageUrl":  "https://github.com/NeonDaThal/bitcoin-cash-topup-releases/releases/tag/v0.1.4-alpha",
+                   "apkDownloadUrl":  "https://github.com/NeonDaThal/bitcoin-cash-topup-releases/releases/download/v0.1.4-alpha/BitcoinCashTopup-v0.1.4-alpha.apk",
+                   "apkFileName":  "BitcoinCashTopup-v0.1.4-alpha.apk",
+                   "apkSha256":  "5d2dcd8602de749f293364ad1877dea9c81a59024ba79dabca742e287c2a1508",
+                   "signingCertificateSha256":  "C2:25:E9:49:AA:31:7A:DE:F1:D3:F8:F8:DF:09:35:25:09:0F:AA:B1:F8:3A:9E:F2:37:05:20:32:8C:B0:B3:45",
+                   "isPrerelease":  true,
+                   "releaseNotes":  [
+                                        "Non-production alpha: real BCH broadcasts remain disabled. Do not send real BCH to unfinished Cash-out requests.",
+                                        "Clearer Topup pricing and fee records, with saved-transaction and delivery safeguards.",
+                                        "Combined Transactions view; historical voucher-management controls remain debug-only.",
+                                        "App Settings adds business name, language selection, FAQs and App Info.",
+                                        "PIN startup/privacy refinements, receipt updates and Android report sharing.",
+                                        "Cash-out integration, complete app backup/restore and translations remain unfinished."
+                                    ]
+               },
+    "minimumSupportedVersionCode":  1,
+    "mandatoryUpdate":  false,
+    "updateMessage":  "A new alpha version of BCH Topups is available.",
+    "installWarning":  "Only install APKs from the official Bitcoin Cash Topup GitHub release page. Android may show a safety warning because BCH Topups is installed outside Google Play."
 }
